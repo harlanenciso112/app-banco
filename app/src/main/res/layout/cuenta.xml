@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/NombreUsuario"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/NumeroCuenta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+
+    <TextView
+        android:id="@+id/EtiquetaSaldo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Saldo disponible"
+        android:textSize="14sp"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/Saldo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/Retirar"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:text="Retirar"
+        android:layout_marginBottom="18dp"/>
+
+    <Button
+        android:id="@+id/Depositar"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:text="Depositar"
+        android:layout_marginBottom="18dp"/>
+
+    <Button
+        android:id="@+id/Enviar"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:text="Enviar"
+        android:layout_marginBottom="18dp"/>
+
+    <Button
+        android:id="@+id/Salir"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:text="Salir" />
+
+</LinearLayout>
